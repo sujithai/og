@@ -1,0 +1,6 @@
+FORMS - ONE-TIME ACTIVATION (most likely cause of "Could not send")
+1. Open your live site, fill any form, submit once.
+2. FormSubmit emails scienwave@gmail.com a message "Activate Form". Check Inbox AND Spam/Promotions.
+3. Click the activation button in that email. Do this once only.
+4. Submit each form again. Emails now arrive in scienwave@gmail.com.
+Notes: test on the live https site (not by double-clicking the file). v12 shows a stored backup copy in /admin if Upstash is set.
